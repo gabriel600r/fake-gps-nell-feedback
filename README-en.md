@@ -6,7 +6,7 @@
 
 **Spoof your GPS location with the help of Nell, a 19-year-old Siamese cat.**
 
-> Fake GPS Nell lets you change your GPS location on Android. Teleport instantly or simulate a real trip along streets and roads, at any speed you like.
+> Fake GPS Nell changes your Android's location: pick a place on the map and your apps see you there. Teleport instantly or simulate a trip along real streets. No root, no sign-up.
 
 📲 **[Get it free on Google Play](https://play.google.com/store/apps/details?id=com.egeainc.fakegpsnell)**
 
@@ -18,8 +18,8 @@
 
 ## 📍 Free
 
-- **Instant teleport** to any point on the map, with address search (Nominatim/OpenStreetMap) or manual coordinates.
-- **Trip simulation** along real streets and roads (OSRM): walking, cycling or driving, at any speed you like.
+- **Instant teleport** to any point on the map: search for a city, an address or a landmark (Nominatim/OpenStreetMap), or type the coordinates.
+- **Trip simulation** along real streets and roads (OSRM): walking, cycling or driving, from 5 to 160 km/h.
 - **Floating joystick** to move in real time.
 - **Session history** with date, duration and place.
 - **Auto-stop:** turns off by itself at the time you choose.
@@ -49,6 +49,7 @@ The ad in the free version never shows up near the start button or over the joys
 ## 🔒 Privacy
 
 - Your favorites, your history and the locations you simulate stay on your phone.
+- If you send an idea or a problem from Settings, only what you write and a few details about the app reach me; never your locations.
 - Ads come from Google AdMob, which uses the device's advertising ID. With PRO they are not loaded.
 - In the European Union, the United Kingdom and Switzerland the app asks for your consent before showing personalized ads.
 
@@ -60,8 +61,7 @@ The ad in the free version never shows up near the start button or over the joys
 
 - Android 7.0 or later
 - The app is available in Spanish and English
-- Enable **"Mock locations"** in Developer options
-- Select **Fake GPS Nell** as the mock location app
+- Choose **Fake GPS Nell** as the "mock location app" in the developer options, only once
 
 ### How to enable mock locations
 
@@ -71,13 +71,15 @@ The ad in the free version never shows up near the start button or over the joys
 4. Tap **Select mock location app**
 5. Choose **Fake GPS Nell**
 
-The app has a built-in wizard that walks you through these steps.
+The app guides you step by step and takes you straight to each place.
+
+Some apps detect mock locations and may not accept them: that is up to each app.
 
 ---
 
 ## 💬 Feedback
 
-Your opinion matters! If you have suggestions, bugs or ideas:
+Your opinion matters! The easiest way is from the app, no sign-up: **Settings → Send an idea or a problem**. You can also use GitHub:
 
 - **Report a bug:** [Open issue](https://github.com/gabriel600r/fake-gps-nell-feedback/issues/new?labels=bug&template=bug_report.md)
 - **Suggest a feature:** [Open issue](https://github.com/gabriel600r/fake-gps-nell-feedback/issues/new?labels=enhancement&template=feature_request.md)

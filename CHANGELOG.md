@@ -1,5 +1,15 @@
 # Novedades — Fake GPS Nell
 
+## 1.7.0 — diciembre 2026
+- **Mandame tus ideas:** en Ajustes, "Enviar una idea o un problema". Me llega directo, sin registrarte.
+- **Arrancar, sin vueltas:** si falta un paso para que funcione, Nell te lo dice y te lleva directo.
+- **Buscar encuentra mejor:** los lugares aparecen con su nombre y en tu idioma, y te avisa cuando no encuentra nada.
+- Si Android cierra la app, la ubicación sigue donde estaba o Nell te avisa para que la arranques con un toque.
+- Los viajes van a la velocidad que elegís, también a paso de caminata, y llegan al lugar exacto.
+- Lo programado sigue después de reiniciar el teléfono y queda en el historial, y el auto-stop respeta la hora.
+- El mapa se completa solo cuando vuelve internet.
+- La app se abre en español o en inglés según tu teléfono, y se lee mejor, también con la letra grande.
+
 ## 1.6.3 — noviembre 2026
 - Arreglos y mejoras de estabilidad al abrir la app.
 
