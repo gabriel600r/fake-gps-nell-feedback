@@ -1,5 +1,15 @@
 # Novedades — Fake GPS Nell
 
+## 1.8.0 — diciembre 2026
+- **Mucha menos batería** con la app abierta: Nell descansa cuando no pasa nada en el mapa.
+- **El modo Loop no se corta:** la ida y vuelta sigue aunque cierres la app o apagues la pantalla.
+- **La flecha mira para donde vas:** en los viajes y con el joystick, los mapas saben para qué lado vas y a qué velocidad.
+- Un viaje programado sale apenas hay internet, si a su hora no había.
+- En "Coordenadas" podés pegar latitud y longitud juntas, como las copia un mapa.
+- Los favoritos que compartís llegan al lugar correcto.
+- El lugar simulado queda siempre a la vista, también con el joystick y en teléfonos chicos.
+- Si la app se actualiza con la ubicación simulada prendida, sigue sola.
+
 ## 1.7.0 — diciembre 2026
 - **Mandame tus ideas:** en Ajustes, "Enviar una idea o un problema". Me llega directo, sin registrarte.
 - **Arrancar, sin vueltas:** si falta un paso para que funcione, Nell te lo dice y te lleva directo.
