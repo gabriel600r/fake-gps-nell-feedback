@@ -1,5 +1,10 @@
 # Novedades — Fake GPS Nell
 
+## 1.8.1 — diciembre 2026
+- **Compartir la app** ahora manda una imagen con lo que hace Nell y el enlace para bajarla.
+- Al abrirla, el pedido de activar la ubicación aparece una sola vez.
+- Si comprás PRO, Ajustes lo muestra enseguida.
+
 ## 1.8.0 — diciembre 2026
 - **Mucha menos batería** con la app abierta: Nell descansa cuando no pasa nada en el mapa.
 - **El modo Loop no se corta:** la ida y vuelta sigue aunque cierres la app o apagues la pantalla.
