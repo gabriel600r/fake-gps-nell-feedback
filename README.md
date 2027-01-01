@@ -11,8 +11,23 @@
 📲 **[Descargala gratis en Google Play](https://play.google.com/store/apps/details?id=com.egeainc.fakegpsnell)**
 
 <p align="center">
-  <img src="assets/feature_graphic.png" alt="Fake GPS Nell Feature Graphic" width="100%">
+  <img src="assets/feature_graphic.png" alt="Fake GPS Nell: tu ubicación, donde quieras" width="100%">
 </p>
+
+<p align="center">
+  <img src="assets/es/captura_1.jpg" alt="Tu ubicación, donde quieras" width="200">
+  <img src="assets/es/captura_2.jpg" alt="Viajá por calles reales" width="200">
+  <img src="assets/es/captura_3.jpg" alt="Movete con el joystick" width="200">
+  <img src="assets/es/captura_4.jpg" alt="Tus lugares, a un toque" width="200">
+</p>
+<p align="center">
+  <img src="assets/es/captura_5.jpg" alt="Arranca sola a tu hora (PRO)" width="200">
+  <img src="assets/es/captura_6.jpg" alt="Ida y vuelta, sin parar (PRO)" width="200">
+  <img src="assets/es/captura_7.jpg" alt="Se apaga sola cuando querés" width="200">
+  <img src="assets/es/captura_8.jpg" alt="Nell te guía paso a paso" width="200">
+</p>
+
+▶️ **[Mirá el video: 29 segundos con Nell](https://www.youtube.com/watch?v=vzIEP83f7ro)**
 
 ---
 
