@@ -27,7 +27,7 @@
   <img src="assets/en/captura_8.jpg" alt="Nell guides you step by step" width="200">
 </p>
 
-▶️ **[Watch the video: 29 seconds with Nell](https://www.youtube.com/watch?v=AcVtHHi1Hs4)**
+▶️ **[Watch the video: 29 seconds with Nell](https://www.youtube.com/watch?v=zytrTe8Hvps)**
 
 ---
 
