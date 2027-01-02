@@ -1,5 +1,8 @@
 # Novedades — Fake GPS Nell
 
+## 1.8.2 — enero 2027
+- **Nell estrena ícono:** ahora es un pin con orejas de gata, en el teléfono y adentro de la app.
+
 ## 1.8.1 — diciembre 2026
 - **Compartir la app** ahora manda una imagen con lo que hace Nell y el enlace para bajarla.
 - Al abrirla, el pedido de activar la ubicación aparece una sola vez.
